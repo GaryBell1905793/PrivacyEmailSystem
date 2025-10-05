@@ -21,7 +21,7 @@ A secure and private email system powered by FHEVM (Fully Homomorphic Encryption
 ## Project Structure
 
 ```
-zama8/
+FHEVM/
 ├── contracts/           # Smart contract code
 │   ├── contracts/      # Solidity contracts
 │   ├── scripts/        # Deployment scripts
@@ -38,7 +38,6 @@ zama8/
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd zama8
    ```
 
 2. **Install dependencies**
